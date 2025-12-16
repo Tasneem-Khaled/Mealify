@@ -622,3 +622,21 @@
         visibility: hidden;
     }
 }
+@media (max-width: 768px) {
+  #Contact .contact-list {
+    column-gap: 0;
+  }
+
+  #Contact .contact-list > div {
+    width: 100%;
+    padding: 15px;
+  }
+
+  #Contact .input-list form input {
+    width: 100%;
+  }
+
+  #Contact .container iframe {
+    height: 35vh;
+  }
+}
