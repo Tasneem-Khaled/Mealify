@@ -601,6 +601,10 @@ button:hover {
     border-radius: 50%;
     color: var(--white-or-black);
 }
+.w-70{
+    width: 70%;
+    padding-left: 6px;
+}
 
 #Contact .contact-list div h3 {
     margin: 0px 0px 5px;

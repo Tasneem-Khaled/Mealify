@@ -3,6 +3,9 @@
 }
 /* xs */
 @media screen and (max-width:640px) {
+    #Home {
+        padding-top: 130px;
+    }
     .xs-w-20 {
         width: 20%;
     }
